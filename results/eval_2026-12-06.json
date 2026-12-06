@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-06",
+  "skill_extraction": {
+    "annotated_count": 10,
+    "total_gold_pool": 40,
+    "accuracy": 0.7349,
+    "precision": 0.8609,
+    "recall": 0.8176,
+    "f1": 0.8387,
+    "per_category": {
+      "General": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ai_ml": {
+        "precision": 0.9167,
+        "recall": 1.0,
+        "f1": 0.9565
+      },
+      "cloud": {
+        "precision": 0.9286,
+        "recall": 1.0,
+        "f1": 0.963
+      },
+      "data_engineering": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "database": {
+        "precision": 0.9474,
+        "recall": 0.9,
+        "f1": 0.9231
+      },
+      "framework": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889
+      },
+      "methodology": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      },
+      "mobile": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "networking": {
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.75
+      },
+      "programming": {
+        "precision": 0.8276,
+        "recall": 0.96,
+        "f1": 0.8889
+      },
+      "security": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "testing": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9
+      },
+      "tools": {
+        "precision": 0.8667,
+        "recall": 0.8125,
+        "f1": 0.8387
+      },
+      "web": {
+        "precision": 0.9231,
+        "recall": 1.0,
+        "f1": 0.96
+      }
+    }
+  },
+  "classification": {
+    "test_pairs": 49,
+    "test_source": "hand_labelled_unseen",
+    "full_model": {
+      "accuracy": 0.8776,
+      "precision": 0.9048,
+      "recall": 0.8261,
+      "f1": 0.8636
+    },
+    "pairs_benchmark": {
+      "count": 108,
+      "accuracy": 0.8519,
+      "precision": 0.8302,
+      "recall": 0.8627,
+      "f1": 0.8462
+    },
+    "model_comparison": [
+      {
+        "model": "Skill Match Only",
+        "accuracy": 0.7755,
+        "precision": 0.8333,
+        "recall": 0.6522,
+        "f1": 0.7317
+      },
+      {
+        "model": "TF-IDF Only (Stem OFF)",
+        "accuracy": 0.7755,
+        "precision": 0.8,
+        "recall": 0.6957,
+        "f1": 0.7442
+      },
+      {
+        "model": "TF-IDF Only (Stem ON)",
+        "accuracy": 0.8367,
+        "precision": 0.8261,
+        "recall": 0.8261,
+        "f1": 0.8261
+      },
+      {
+        "model": "Word2Vec Only (SIF)",
+        "accuracy": 0.8367,
+        "precision": 0.7586,
+        "recall": 0.9565,
+        "f1": 0.8462
+      },
+      {
+        "model": "HireIQ Full Model",
+        "accuracy": 0.8776,
+        "precision": 0.9048,
+        "recall": 0.8261,
+        "f1": 0.8636
+      }
+    ],
+    "stemming_ab": {
+      "stem_off_f1": 0.7442,
+      "stem_on_f1": 0.8261,
+      "stem_off_accuracy": 0.7755,
+      "stem_on_accuracy": 0.8367
+    },
+    "tier_distributions": {
+      "jd_fullstack_developer": {
+        "Low Match": 421,
+        "Under Review": 17,
+        "Qualified": 8,
+        "Strong Candidate": 4
+      },
+      "jd_machine_learning_engineer": {
+        "Low Match": 419,
+        "Under Review": 17,
+        "Qualified": 7,
+        "Strong Candidate": 7
+      },
+      "jd_devops_cloud_engineer": {
+        "Low Match": 426,
+        "Qualified": 10,
+        "Under Review": 10,
+        "Strong Candidate": 4
+      }
+    },
+    "text_generation": {
+      "sample_count": 4,
+      "bleu_2": 0.5171,
+      "rouge_1_f1": 0.7562,
+      "rouge_l_f1": 0.5318
+    }
+  },
+  "word2vec": {
+    "vocab_size": 11555,
+    "embedding_dim": 64,
+    "window_size": 4,
+    "min_count": 2,
+    "loss_history": [
+      2.6019,
+      2.1342,
+      1.962,
+      1.8767,
+      1.8286,
+      1.7986,
+      1.7781,
+      1.7639,
+      1.7541,
+      1.744,
+      1.7371,
+      1.7318,
+      1.7266,
+      1.723,
+      1.7198
+    ],
+    "hyperparameters": {
+      "embedding_dim": 64,
+      "window_size": 4,
+      "min_count": 2,
+      "seed": 42,
+      "subsample_t": 0.001,
+      "neg_samples": 5,
+      "loss_type": "negative_sampling",
+      "epochs": 15,
+      "lr": 0.01,
+      "batch_size": 4096,
+      "num_pairs": 1331630
+    },
+    "sample_neighbors": {
+      "python": [
+        {
+          "word": "pandas",
+          "similarity": 0.6915
+        },
+        {
+          "word": "bash",
+          "similarity": 0.6712
+        },
+        {
+          "word": "scripting",
+          "similarity": 0.6598
+        },
+        {
+          "word": "programming",
+          "similarity": 0.6524
+        },
+        {
+          "word": "junit",
+          "similarity": 0.627
+        }
+      ],
+      "java": [
+        {
+          "word": "ipx",
+          "similarity": 0.6865
+        },
+        {
+          "word": "jsp",
+          "similarity": 0.6852
+        },
+        {
+          "word": "php",
+          "similarity": 0.6807
+        },
+        {
+          "word": "lamp",
+          "similarity": 0.6796
+        },
+        {
+          "word": "subsystem",
+          "similarity": 0.6412
+        }
+      ],
+      "sql": [
+        {
+          "word": "redgate",
+          "similarity": 0.6923
+        },
+        {
+          "word": "textpad",
+          "similarity": 0.6854
+        },
+        {
+          "word": "suse",
+          "similarity": 0.6567
+        },
+        {
+          "word": "mysql",
+          "similarity": 0.649
+        },
+        {
+          "word": "unix",
+          "similarity": 0.6462
+        }
+      ],
+      "linux": [
+        {
+          "word": "terraform",
+          "similarity": 0.718
+        },
+        {
+          "word": "ubuntu",
+          "similarity": 0.7111
+        },
+        {
+          "word": "os",
+          "similarity": 0.685
+        },
+        {
+          "word": "suse",
+          "similarity": 0.6794
+        },
+        {
+          "word": "centos",
+          "similarity": 0.6745
+        }
+      ],
+      "developer": [
+        {
+          "word": "timebox",
+          "similarity": 0.5863
+        },
+        {
+          "word": "scientist",
+          "similarity": 0.5223
+        },
+        {
+          "word": "standups",
+          "similarity": 0.516
+        },
+        {
+          "word": "reflections",
+          "similarity": 0.5131
+        },
+        {
+          "word": "front-end",
+          "similarity": 0.5129
+        }
+      ]
+    }
+  },
+  "fairness": {
+    "mean_abs_rank_change": 2.12,
+    "max_rank_change": 61,
+    "top_20_overlap_pct": 100.0
+  }
+}

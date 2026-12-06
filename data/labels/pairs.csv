@@ -1,0 +1,121 @@
+pair_id,candidate_id,category,jd_id,label,binary_relevant,status,notes
+P001,83816738,INFORMATION-TECHNOLOGY,jd_fullstack_developer,1.0,1.0,prefilled,"auto-overlap=10: css, git, html, javascript"
+P002,10624813,ENGINEERING,jd_fullstack_developer,1.0,1.0,prefilled,"auto-overlap=7: css, html, javascript, mongodb"
+P003,27152464,ENGINEERING,jd_fullstack_developer,1.0,1.0,prefilled,"auto-overlap=6: mongodb, postgresql, postman, python"
+P004,20674668,INFORMATION-TECHNOLOGY,jd_fullstack_developer,1.0,1.0,prefilled,"auto-overlap=5: css, html, javascript, python"
+P005,12763627,INFORMATION-TECHNOLOGY,jd_fullstack_developer,1.0,1.0,labelled,ASP.NET web developer with HTML/CSS/JS/SQL
+P006,13575312,HEALTHCARE,jd_fullstack_developer,0.5,1.0,labelled,IT Project Manager with SDLC/SQL/JS background
+P007,16186411,INFORMATION-TECHNOLOGY,jd_fullstack_developer,1.0,1.0,labelled,.NET Web Developer with C#/ASP.Net/JS/CSS/HTML/SQL
+P008,18067556,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.5,1.0,labelled,Master Data Manager with Python/SQL/HTML/CSS
+P009,26746496,INFORMATION-TECHNOLOGY,jd_fullstack_developer,1.0,1.0,labelled,.NET Web Developer with ASP.Net MVC/JS/CSS/HTML/SQL
+P010,28126340,INFORMATION-TECHNOLOGY,jd_fullstack_developer,1.0,1.0,labelled,Client/Server web developer with ASP.net/HTML/SQL/JS
+P011,10089434,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.0,0.0,labelled,"Systems Administrator / helpdesk, not web dev"
+P012,10641230,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.5,1.0,labelled,IT Management with client/server & HTML/CSS/JS
+P013,12011623,ENGINEERING,jd_fullstack_developer,0.5,1.0,labelled,Analytics Engineer with Python/SQL/ASP.NET/HTML
+P014,12472574,ENGINEERING,jd_fullstack_developer,0.5,1.0,labelled,QA Team Lead with software testing & HTML/JS/SQL
+P015,28762662,ENGINEERING,jd_fullstack_developer,0.5,1.0,labelled,Software Engineering Manager with JS/CSS/REST
+P016,10265057,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.5,1.0,prefilled,"auto-overlap=2: python, sql"
+P017,11957080,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.5,1.0,prefilled,"auto-overlap=2: html, sql"
+P018,11981094,ENGINEERING,jd_fullstack_developer,0.5,1.0,labelled,Software Engineering Manager with C++/JS/REST
+P019,12635195,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.5,1.0,labelled,IT Instructor teaching Python/C#/JS
+P020,13405733,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.5,1.0,labelled,IT Director with app support & Python/SQL
+P021,15651486,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.0,0.0,labelled,IT Director focused on Cisco networking
+P022,20024870,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.0,0.0,labelled,IT Business Analyst Intern (Excel/SQL)
+P023,20566550,ENGINEERING,jd_fullstack_developer,0.0,0.0,labelled,Mechanical/CAD engineering intern
+P024,20879311,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.5,1.0,labelled,IT & Analytics Director with Node.js/SQL
+P025,21038022,ENGINEERING,jd_fullstack_developer,0.0,0.0,labelled,Manufacturing process engineering manager
+P026,26480367,INFORMATION-TECHNOLOGY,jd_fullstack_developer,0.0,0.0,labelled,Desktop support specialist
+P027,28078163,ENGINEERING,jd_fullstack_developer,0.5,1.0,labelled,Software Engineering Manager with C++/JS/REST
+P028,28630325,ENGINEERING,jd_fullstack_developer,0.5,1.0,labelled,Software Engineering Team Lead with SDLC/REST
+P029,10062724,HEALTHCARE,jd_fullstack_developer,0.0,0.0,prefilled,auto-overlap=0: 
+P030,10100240,CONSTRUCTION,jd_fullstack_developer,0.0,0.0,prefilled,auto-overlap=0: 
+P031,10268614,FITNESS,jd_fullstack_developer,0.0,0.0,prefilled,auto-overlap=0: 
+P032,10344379,ADVOCATE,jd_fullstack_developer,0.0,0.0,prefilled,auto-overlap=0: 
+P033,10395944,AVIATION,jd_fullstack_developer,0.0,0.0,labelled,Aviation line service technician
+P034,10694288,HR,jd_fullstack_developer,0.0,0.0,labelled,HR benefits coordinator
+P035,10738095,APPAREL,jd_fullstack_developer,0.0,0.0,labelled,Apparel beauty advisor
+P036,10926726,PUBLIC-RELATIONS,jd_fullstack_developer,0.0,0.0,labelled,PR assistant director
+P037,11088337,BUSINESS-DEVELOPMENT,jd_fullstack_developer,0.0,0.0,labelled,Business development manager
+P038,11169163,AVIATION,jd_fullstack_developer,0.0,0.0,labelled,Aviation logistics supervisor
+P039,11232471,APPAREL,jd_fullstack_developer,0.0,0.0,labelled,Retail softlines manager
+P040,11332602,FITNESS,jd_fullstack_developer,0.0,0.0,labelled,Fitness general manager
+P041,83816738,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,1.0,1.0,prefilled,"auto-overlap=7: algorithms, aws, git, jira"
+P042,50328713,ENGINEERING,jd_machine_learning_engineer,1.0,1.0,prefilled,"auto-overlap=5: git, machine learning, python, sql"
+P043,10624813,ENGINEERING,jd_machine_learning_engineer,1.0,1.0,prefilled,"auto-overlap=4: aws, jira, python, sql"
+P044,12011623,ENGINEERING,jd_machine_learning_engineer,1.0,1.0,prefilled,"auto-overlap=4: algorithms, machine learning, python, sql"
+P045,20566550,ENGINEERING,jd_machine_learning_engineer,0.5,1.0,labelled,Engineering intern with Python/R/MATLAB/CAD
+P046,27152464,ENGINEERING,jd_machine_learning_engineer,0.5,1.0,labelled,QA Engineering Manager with Python/PostgreSQL/SQL
+P047,13575312,HEALTHCARE,jd_machine_learning_engineer,0.0,0.0,labelled,"IT Project Manager PMP, not ML"
+P048,18067556,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.5,1.0,labelled,Master Data Manager with AWS/Python/SQL
+P049,28505854,ENGINEERING,jd_machine_learning_engineer,1.0,1.0,labelled,Engineering Manager with ML/CV/TensorFlow
+P050,10265057,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.5,1.0,prefilled,"auto-overlap=2: python, sql"
+P051,12763627,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.5,1.0,prefilled,"auto-overlap=2: jira, sql"
+P052,13264796,ENGINEERING,jd_machine_learning_engineer,0.5,1.0,labelled,Engineering Director with CV/data science
+P053,13405733,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.0,0.0,labelled,IT Director focused on ops/leadership
+P054,20674668,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.0,0.0,labelled,Drupal CMS web developer
+P055,20824105,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.5,1.0,labelled,IT/AWS intern with Python scripting
+P056,10265057,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.5,1.0,prefilled,"auto-overlap=2: python, sql"
+P057,12763627,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.5,1.0,prefilled,"auto-overlap=2: jira, sql"
+P058,13264796,ENGINEERING,jd_machine_learning_engineer,0.5,1.0,labelled,Engineering Director with CV/data science
+P059,13405733,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.0,0.0,labelled,IT Director focused on ops/leadership
+P060,20674668,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.0,0.0,labelled,Drupal CMS web developer
+P061,20824105,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.5,1.0,labelled,IT/AWS intern with Python scripting
+P062,20879311,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.5,1.0,labelled,IT & Analytics Director
+P063,29051656,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.0,0.0,labelled,Oracle/SQL Server DBA
+P064,32959732,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.0,0.0,labelled,Senior IT Director ERP/networking
+P065,32985311,ENGINEERING,jd_machine_learning_engineer,0.5,1.0,labelled,Software Analyst with Python/R/SQL
+P066,33381211,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.0,0.0,labelled,VP IT executive leadership
+P067,37335325,ENGINEERING,jd_machine_learning_engineer,0.0,0.0,labelled,QA Test Manager
+P068,70089206,INFORMATION-TECHNOLOGY,jd_machine_learning_engineer,0.0,0.0,labelled,IT QA/CMMI specialist
+P069,10062724,HEALTHCARE,jd_machine_learning_engineer,0.0,0.0,prefilled,auto-overlap=0: 
+P070,10100240,CONSTRUCTION,jd_machine_learning_engineer,0.0,0.0,prefilled,auto-overlap=0: 
+P071,10228751,BUSINESS-DEVELOPMENT,jd_machine_learning_engineer,0.0,0.0,prefilled,auto-overlap=0: 
+P072,10268614,FITNESS,jd_machine_learning_engineer,0.0,0.0,prefilled,auto-overlap=0: 
+P073,10344379,ADVOCATE,jd_machine_learning_engineer,0.0,0.0,labelled,Advocate administrative support
+P074,10395944,AVIATION,jd_machine_learning_engineer,0.0,0.0,labelled,Aviation line service technician
+P075,10694288,HR,jd_machine_learning_engineer,0.0,0.0,labelled,HR coordinator
+P076,10738095,APPAREL,jd_machine_learning_engineer,0.0,0.0,labelled,Apparel beauty advisor
+P077,10926726,PUBLIC-RELATIONS,jd_machine_learning_engineer,0.0,0.0,labelled,PR assistant director
+P078,11088337,BUSINESS-DEVELOPMENT,jd_machine_learning_engineer,0.0,0.0,labelled,Business development manager
+P079,11169163,AVIATION,jd_machine_learning_engineer,0.0,0.0,labelled,Aviation logistics supervisor
+P080,11232471,APPAREL,jd_machine_learning_engineer,0.0,0.0,labelled,Retail softlines manager
+P081,83816738,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,1.0,1.0,prefilled,"auto-overlap=5: aws, git, jenkins, linux"
+P082,20824105,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,1.0,1.0,prefilled,"auto-overlap=4: aws, bash, linux, python"
+P083,50328713,ENGINEERING,jd_devops_cloud_engineer,1.0,1.0,prefilled,"auto-overlap=4: bash, git, linux, python"
+P084,10624813,ENGINEERING,jd_devops_cloud_engineer,0.5,1.0,prefilled,"auto-overlap=3: aws, jenkins, python"
+P085,18067556,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.5,1.0,labelled,Master Data Manager with AWS/Linux/Python
+P086,22890839,ENGINEERING,jd_devops_cloud_engineer,0.5,1.0,labelled,Technical support engineer with Linux/Bash/Python
+P087,29051656,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,1.0,1.0,labelled,IT DBA/Infrastructure Specialist with AWS/Linux/Bash
+P088,37335325,ENGINEERING,jd_devops_cloud_engineer,0.5,1.0,labelled,Test Engineering Manager with Git/Jenkins/Linux
+P089,10089434,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.5,1.0,prefilled,"auto-overlap=2: bash, linux"
+P090,20237244,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.5,1.0,prefilled,"auto-overlap=2: bash, linux"
+P091,21366189,CONSULTANT,jd_devops_cloud_engineer,1.0,1.0,labelled,Senior IT Infrastructure Specialist with AWS/Linux
+P092,27152464,ENGINEERING,jd_devops_cloud_engineer,0.5,1.0,labelled,QA Engineering Manager with Linux/Python/VMware
+P093,32959732,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.5,1.0,labelled,Senior IT Director with Cloud/AWS/Linux
+P094,33381211,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.5,1.0,labelled,VP IT Software Engineering with AWS/Microservices
+P095,54227873,ENGINEERING,jd_devops_cloud_engineer,0.0,0.0,labelled,CS/BIM AutoCAD intern
+P096,10089434,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.5,1.0,prefilled,"auto-overlap=2: bash, linux"
+P097,20237244,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.5,1.0,prefilled,"auto-overlap=2: bash, linux"
+P098,27152464,ENGINEERING,jd_devops_cloud_engineer,0.5,1.0,labelled,QA Engineering Manager with Linux/Python/VMware
+P099,32959732,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.5,1.0,labelled,Senior IT Director with Cloud/AWS/Linux
+P100,33381211,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.5,1.0,labelled,VP IT Software Engineering with AWS/Microservices
+P101,54227873,ENGINEERING,jd_devops_cloud_engineer,0.0,0.0,labelled,CS/BIM AutoCAD intern
+P102,82246962,ENGINEERING,jd_devops_cloud_engineer,0.0,0.0,labelled,Electronics manufacturing test engineer
+P103,10265057,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.0,0.0,labelled,RF/microwave hardware engineer
+P104,10641230,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.0,0.0,labelled,IT hardware/desktop management
+P105,11584809,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.0,0.0,labelled,Building automation systems manager
+P106,11957080,INFORMATION-TECHNOLOGY,jd_devops_cloud_engineer,0.0,0.0,labelled,IT support specialist
+P107,11981094,ENGINEERING,jd_devops_cloud_engineer,0.5,1.0,labelled,Software Engineering Manager with Jenkins/C++
+P108,12011623,ENGINEERING,jd_devops_cloud_engineer,0.0,0.0,labelled,"Data Analytics Technician, not DevOps"
+P109,10062724,HEALTHCARE,jd_devops_cloud_engineer,0.0,0.0,prefilled,auto-overlap=0: 
+P110,10100240,CONSTRUCTION,jd_devops_cloud_engineer,0.0,0.0,prefilled,auto-overlap=0: 
+P111,10228751,BUSINESS-DEVELOPMENT,jd_devops_cloud_engineer,0.0,0.0,prefilled,auto-overlap=0: 
+P112,10268614,FITNESS,jd_devops_cloud_engineer,0.0,0.0,prefilled,auto-overlap=0: 
+P113,10344379,ADVOCATE,jd_devops_cloud_engineer,0.0,0.0,labelled,Advocate administrative support
+P114,10395944,AVIATION,jd_devops_cloud_engineer,0.0,0.0,labelled,Aviation line service technician
+P115,10694288,HR,jd_devops_cloud_engineer,0.0,0.0,labelled,HR coordinator
+P116,10738095,APPAREL,jd_devops_cloud_engineer,0.0,0.0,labelled,Apparel beauty advisor
+P117,10926726,PUBLIC-RELATIONS,jd_devops_cloud_engineer,0.0,0.0,labelled,PR assistant director
+P118,11088337,BUSINESS-DEVELOPMENT,jd_devops_cloud_engineer,0.0,0.0,labelled,Business development manager
+P119,11169163,AVIATION,jd_devops_cloud_engineer,0.0,0.0,labelled,Aviation logistics supervisor
+P120,11232471,APPAREL,jd_devops_cloud_engineer,0.0,0.0,labelled,Retail softlines manager
